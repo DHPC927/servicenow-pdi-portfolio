@@ -1,0 +1,18 @@
+{
+  "_comment": "sys_security_acl record as verified on dev410303 on 2026-10-27 (sys_ids omitted). Role attached via one sys_security_acl_role join row.",
+  "name": "incident.priority",
+  "type": "record",
+  "operation": "write",
+  "decision_type": "Allow If",
+  "active": true,
+  "admin_overrides": true,
+  "advanced": false,
+  "condition": "",
+  "script": "",
+  "description": "Allow write for priority in incident, for users with role itil.",
+  "application": "Global",
+  "requires_role": ["itil"],
+  "created_by": "admin",
+  "created_on": "2026-10-27",
+  "update_set": "Priority Field ACL v1.0.0"
+}
