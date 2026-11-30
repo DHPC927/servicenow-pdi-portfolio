@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-11-18 20:33:52">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Scripted REST API returning a caller's active incidents as JSON</description>
+<inserted/>
+<name>Incident Lookup REST API v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>4d62f84f47201310ccb876a4416d4370</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-18 20:33:51</sys_created_on>
+<sys_id>b37f918747241310ccb876a4416d4344</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-18 20:33:51</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_operation_d30a70cb47601310ccb876a4416d43b1</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ws_operation"&gt;&lt;sys_ws_operation action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;consumes&gt;application/json,application/xml,text/xml&lt;/consumes&gt;&lt;consumes_customized&gt;false&lt;/consumes_customized&gt;&lt;default_operation_uri/&gt;&lt;enforce_acl/&gt;&lt;http_method&gt;GET&lt;/http_method&gt;&lt;name&gt;By caller&lt;/name&gt;&lt;operation_script&gt;&lt;![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+    // Same gate as the GlideAjax version (Task 11): itil only
+    if (!gs.hasRole('itil')) {
+        response.setStatus(403);
+        return { error: 'itil role required' };
+    }
+
+    var callerId = request.pathParams.caller_id;
+    if (!callerId || callerId.length != 32) {
+        response.setStatus(400);
+        return { error: 'caller_id must be a 32-character sys_id' };
+    }
+
+    var gr = new GlideRecord('incident');
+    gr.addQuery('caller_id', callerId);
+    gr.addActiveQuery();
+    gr.orderByDesc('sys_created_on');
+    gr.query();
+
+    var incidents = [];
+    while (gr.next()) {
+        incidents.push({
+            number: gr.getValue('number'),
+            short_description: gr.getValue('short_description'),
+            state: gr.getDisplayValue('state'),
+            sys_id: gr.getUniqueValue()
+        });
+    }
+
+    return {
+        caller_id: callerId,
+        count: incidents.length,
+        incidents: incidents
+    };
+
+})(request, response);]]&gt;&lt;/operation_script&gt;&lt;operation_uri&gt;/api/1544827/incident_lookup/by-caller/{caller_id}&lt;/operation_uri&gt;&lt;produces&gt;application/json,application/xml,text/xml&lt;/produces&gt;&lt;produces_customized&gt;false&lt;/produces_customized&gt;&lt;relative_path&gt;/by-caller/{caller_id}&lt;/relative_path&gt;&lt;request_example/&gt;&lt;requires_acl_authorization&gt;true&lt;/requires_acl_authorization&gt;&lt;requires_authentication&gt;true&lt;/requires_authentication&gt;&lt;requires_snc_internal_role&gt;true&lt;/requires_snc_internal_role&gt;&lt;short_description/&gt;&lt;support_trailing_slash&gt;false&lt;/support_trailing_slash&gt;&lt;sys_class_name&gt;sys_ws_operation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-18 17:52:11&lt;/sys_created_on&gt;&lt;sys_id&gt;d30a70cb47601310ccb876a4416d43b1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;By caller&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ws_operation_d30a70cb47601310ccb876a4416d43b1&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-18 17:52:11&lt;/sys_updated_on&gt;&lt;web_service_definition display_value="Incident Lookup"&gt;48f2f88f47201310ccb876a4416d435e&lt;/web_service_definition&gt;&lt;web_service_version/&gt;&lt;/sys_ws_operation&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;d30a70cb47601310ccb876a4416d43b1&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-18 17:52:11&lt;/sys_created_on&gt;&lt;sys_id&gt;3b7af8cb47601310ccb876a4416d4398&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-18 17:52:11&lt;/sys_updated_on&gt;&lt;table&gt;sys_ws_operation&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1553188872</payload_hash>
+<remote_update_set display_value="Incident Lookup REST API v1.0.0">b37f918747241310ccb876a4416d4344</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-18 20:33:51</sys_created_on>
+<sys_id>c88f918747241310ccb876a4416d4345</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1efc9a4090000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-18 20:33:51</sys_updated_on>
+<table/>
+<target_name>By caller</target_name>
+<type>Scripted REST Resource</type>
+<update_domain>global</update_domain>
+<update_guid>7f7a7ccbac601310d0f21040abe6eaf7</update_guid>
+<update_guid_history>7f7a7ccbac601310d0f21040abe6eaf7:1553188872</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_definition_48f2f88f47201310ccb876a4416d435e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/1544827/incident_lookup</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>44bb852d076e83102311d7ed784cb1ee</enforce_acl><is_versioned>false</is_versioned><name>Incident Lookup</name><namespace>1544827</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>incident_lookup</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-18 17:47:00</sys_created_on><sys_id>48f2f88f47201310ccb876a4416d435e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Incident Lookup</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ws_definition_48f2f88f47201310ccb876a4416d435e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-18 17:47:00</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+<payload_hash>1954648960</payload_hash>
+<remote_update_set display_value="Incident Lookup REST API v1.0.0">b37f918747241310ccb876a4416d4344</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-18 20:33:51</sys_created_on>
+<sys_id>fb7f918747241310ccb876a4416d4344</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1efc4e4c40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-18 20:33:51</sys_updated_on>
+<table/>
+<target_name>Incident Lookup</target_name>
+<type>Scripted REST API</type>
+<update_domain>global</update_domain>
+<update_guid>8459f84b32601310a743f8833f206852</update_guid>
+<update_guid_history>8459f84b32601310a743f8833f206852:1954648960</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
