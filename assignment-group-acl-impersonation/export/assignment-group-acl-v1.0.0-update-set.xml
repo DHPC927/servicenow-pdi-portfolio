@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-11-04 20:37:49">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>field-level write ACL on incident Assignment group, requires incident_manager; tested by impersonation.</description>
+<inserted/>
+<name>Assignment Group ACL v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>6d53116e47d8d750ccb876a4416d43c0</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-04 20:37:47</sys_created_on>
+<sys_id>0d2a5daa471cd750ccb876a4416d43a0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-04 20:37:47</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_99071526471cd750ccb876a4416d436b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>incident.assignment_group</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-04 20:26:40</sys_created_on><sys_id>99071526471cd750ccb876a4416d436b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>incident.assignment_group</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_99071526471cd750ccb876a4416d436b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-04 20:26:40</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-1929377628</payload_hash>
+<remote_update_set display_value="Assignment Group ACL v1.0.0">0d2a5daa471cd750ccb876a4416d43a0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-04 20:37:47</sys_created_on>
+<sys_id>412a5daa471cd750ccb876a4416d43a1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1a83e09bf0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-04 20:37:47</sys_updated_on>
+<table>incident.assignment_group</table>
+<target_name>incident.assignment_group</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>9e97d566561cd750398b8f124b4f2c93</update_guid>
+<update_guid_history>9e97d566561cd750398b8f124b4f2c93:-1929377628</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_0b07912a47d8d750ccb876a4416d4359</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-04 20:26:40</sys_created_on><sys_id>0b07912a47d8d750ccb876a4416d4359</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.incident_manager</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="">99071526471cd750ccb876a4416d436b</sys_security_acl><sys_update_name>sys_security_acl_role_0b07912a47d8d750ccb876a4416d4359</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-04 20:26:40</sys_updated_on><sys_user_role display_value="incident_manager" name="incident_manager">415f09c10bb63200ecfd818393673af1</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-668475077</payload_hash>
+<remote_update_set display_value="Assignment Group ACL v1.0.0">0d2a5daa471cd750ccb876a4416d43a0</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-04 20:37:47</sys_created_on>
+<sys_id>852a5daa471cd750ccb876a4416d43a1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1a83e097c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-04 20:37:47</sys_updated_on>
+<table>99071526471cd750ccb876a4416d436b</table>
+<target_name>.incident_manager</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>de975566ec1cd7501e01a633776ded43</update_guid>
+<update_guid_history>de975566ec1cd7501e01a633776ded43:-668475077</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
