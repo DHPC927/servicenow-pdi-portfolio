@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-11-05 17:29:41">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>client-callable Script Include + onChange client script showing the caller's open incident count via GlideAjax</description>
+<inserted/>
+<name>Caller Open Incidents GlideAjax v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>66ab2576479c5b50ccb876a4416d4398</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-05 17:29:40</sys_created_on>
+<sys_id>07a871fe47dc5b50ccb876a4416d4365</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-05 17:29:40</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_17e079fe479c5b50ccb876a4416d43dd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>CallerOpenIncidentsAjax</name><operation display_value="execute">execute</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-05 16:55:48</sys_created_on><sys_id>17e079fe479c5b50ccb876a4416d43dd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>CallerOpenIncidentsAjax</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_17e079fe479c5b50ccb876a4416d43dd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-05 16:55:48</sys_updated_on><type display_value="client_callable_script_include">client_callable_script_include</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1720689904</payload_hash>
+<remote_update_set display_value="Caller Open Incidents GlideAjax v1.0.0">07a871fe47dc5b50ccb876a4416d4365</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-05 17:29:40</sys_created_on>
+<sys_id>0fa871fe47dc5b50ccb876a4416d4366</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1aca359fc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-05 17:29:40</sys_updated_on>
+<table>CallerOpenIncidentsAjax</table>
+<target_name>CallerOpenIncidentsAjax</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>17e0b9fedd9c5b5096332b7b0d22473b</update_guid>
+<update_guid_history>17e0b9fedd9c5b5096332b7b0d22473b:1720689904</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_9be0b9fe479c5b50ccb876a4416d433d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-05 16:55:49</sys_created_on><sys_id>9be0b9fe479c5b50ccb876a4416d433d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>CallerOpenIncidentsAjax.itil</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="CallerOpenIncidentsAjax">17e079fe479c5b50ccb876a4416d43dd</sys_security_acl><sys_update_name>sys_security_acl_role_9be0b9fe479c5b50ccb876a4416d433d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-05 16:55:49</sys_updated_on><sys_user_role display_value="itil" name="itil">282bf1fac6112285017366cb5f867469</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-2043646321</payload_hash>
+<remote_update_set display_value="Caller Open Incidents GlideAjax v1.0.0">07a871fe47dc5b50ccb876a4416d4365</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-05 17:29:40</sys_created_on>
+<sys_id>43a871fe47dc5b50ccb876a4416d4367</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1aca35a8e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-05 17:29:40</sys_updated_on>
+<table>CallerOpenIncidentsAjax</table>
+<target_name>CallerOpenIncidentsAjax.itil</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>d7e0b9fe0a9c5b50c5a42c5dea00eb44</update_guid>
+<update_guid_history>d7e0b9fe0a9c5b50c5a42c5dea00eb44:-2043646321</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_2905fdf647dc5b50ccb876a4416d43f1</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;caller_id&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Show caller open incident count&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    var ga = new GlideAjax('CallerOpenIncidentsAjax');
+    ga.addParam('sysparm_name', 'getOpenCount');
+    ga.addParam('sysparm_caller_id', newValue);
+    ga.getXMLAnswer(function(answer) {
+        g_form.clearMessages();
+        g_form.addInfoMessage('This caller already has ' + answer + ' open incident(s).');
+    });
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-05 17:16:46&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;2905fdf647dc5b50ccb876a4416d43f1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Show caller open incident count&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_2905fdf647dc5b50ccb876a4416d43f1&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-05 17:16:46&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1829093409</payload_hash>
+<remote_update_set display_value="Caller Open Incidents GlideAjax v1.0.0">07a871fe47dc5b50ccb876a4416d4365</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-05 17:29:40</sys_created_on>
+<sys_id>4ba871fe47dc5b50ccb876a4416d4365</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1acb68c160000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-05 17:29:40</sys_updated_on>
+<table>incident</table>
+<target_name>Show caller open incident count</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>d6b5757a46dc5b50d4784d985b79b59d</update_guid>
+<update_guid_history>d6b5757a46dc5b50d4784d985b79b59d:1829093409</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_include_633ca9b6479c5b50ccb876a4416d431c</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;global.CallerOpenIncidentsAjax&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;CallerOpenIncidentsAjax&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var CallerOpenIncidentsAjax = Class.create();
+CallerOpenIncidentsAjax.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+
+    getOpenCount: function() {
+        var callerId = this.getParameter('sysparm_caller_id');
+        if (!callerId) {
+            return '0';
+        }
+
+        var ga = new GlideAggregate('incident');
+        ga.addQuery('caller_id', callerId);
+        ga.addActiveQuery();
+        ga.addAggregate('COUNT');
+        ga.query();
+
+        var count = 0;
+        if (ga.next()) {
+            count = ga.getAggregate('COUNT');
+        }
+        return String(count);
+    },
+
+    type: 'CallerOpenIncidentsAjax'
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-05 16:55:48&lt;/sys_created_on&gt;&lt;sys_id&gt;633ca9b6479c5b50ccb876a4416d431c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;CallerOpenIncidentsAjax&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_633ca9b6479c5b50ccb876a4416d431c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-05 16:55:48&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;633ca9b6479c5b50ccb876a4416d431c&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-05 16:55:47&lt;/sys_created_on&gt;&lt;sys_id&gt;c7e079fe479c5b50ccb876a4416d43d8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-05 16:55:47&lt;/sys_updated_on&gt;&lt;table&gt;sys_script_include&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1504656640</payload_hash>
+<remote_update_set display_value="Caller Open Incidents GlideAjax v1.0.0">07a871fe47dc5b50ccb876a4416d4365</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-05 17:29:40</sys_created_on>
+<sys_id>c7a871fe47dc5b50ccb876a4416d4366</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1aca35ab20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-05 17:29:40</sys_updated_on>
+<table/>
+<target_name>CallerOpenIncidentsAjax</target_name>
+<type>Script Include</type>
+<update_domain>global</update_domain>
+<update_guid>9be0b9fe7f9c5b507b1e95d9fa46a654</update_guid>
+<update_guid_history>9be0b9fe7f9c5b507b1e95d9fa46a654:-1504656640</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
