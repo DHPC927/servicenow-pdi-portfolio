@@ -1,0 +1,6 @@
+number,short_description,impact,urgency,caller,state
+INC0020001,Printer on floor 3 not printing,3,3,Abel Tuter,New
+INC0020002,VPN drops every ten minutes,2,2,Fred Luddy,In Progress
+INC0020003,Email stuck in outbox,2,,Beth Anglin,New
+INC0020004,Laptop battery swelling,1,1,Abel Tuter,Pending
+INC0020005,Need access to the shared drive,3,2,Fred Luddy,On Hold
