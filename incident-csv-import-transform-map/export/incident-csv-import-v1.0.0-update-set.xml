@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-11-19 19:52:18">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>Incident CSV Import v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>cef1c6d747649310ccb876a4416d43d4</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>f09f5adb47289310ccb876a4416d4308</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_null</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="" extends="sys_import_set_row" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>enforce_dot_walk_cross_scope_access=true</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label/><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element/><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Collection">collection</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>89648edb47649310ccb876a4416d430d</sys_id><sys_name>u_incident_csv_import</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_null</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-78672937</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>309f5adb47289310ccb876a4416d430a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f138ac0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>99648edbaf649310fba6c6c25f302633</update_guid>
+<update_guid_history>99648edbaf649310fba6c6c25f302633:-78672937</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_u_short_description</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_short_description" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=short_description</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>short_description</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_short_description</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>c9648edb47649310ccb876a4416d4317</sys_id><sys_name>short_description</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_u_short_description</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>884756564</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>349f5adb47289310ccb876a4416d430b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f138fe0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV.short_description</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>99648edb5b6493104303ace215ef8b49</update_guid>
+<update_guid_history>99648edb5b6493104303ace215ef8b49:884756564</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_module_59648edb47649310ccb876a4416d4381</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Import Sets">import_sets</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title>Incident CSV</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>u_incident_csv_import</name><order>1100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>59648edb47649310ccb876a4416d4381</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Incident CSV</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_app_module_59648edb47649310ccb876a4416d4381</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:32</sys_updated_on><timeline_page/><title>Incident CSV</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+<payload_hash>162277106</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>389f5adb47289310ccb876a4416d4308</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f13aa30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV</target_name>
+<type>Module</type>
+<update_domain>global</update_domain>
+<update_guid>9d648edb016493102901fd38529d4587</update_guid>
+<update_guid_history>9d648edb016493102901fd38529d4587:162277106</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_8906569b47e49310ccb876a4416d431f</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;ignore&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Incident CSV to Incident"&gt;fab4061f47649310ccb876a4416d43b2&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_caller&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_incident_csv_import&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 19:10:51&lt;/sys_created_on&gt;&lt;sys_id&gt;8906569b47e49310ccb876a4416d431f&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_caller&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_8906569b47e49310ccb876a4416d431f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 19:19:50&lt;/sys_updated_on&gt;&lt;target_field&gt;caller_id&lt;/target_field&gt;&lt;target_table&gt;incident&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-796231892</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>389f5adb47289310ccb876a4416d430c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f5403e150000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>u_caller</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>292852db32e493101c7594e29dbac388</update_guid>
+<update_guid_history>292852db32e493101c7594e29dbac388:-796231892,821652db46e493107fd6d45a2154ce81:-324762302</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_script_a1d91a5347289310ccb876a4416d439f</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_script"&gt;&lt;sys_transform_script action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;map display_value="Incident CSV to Incident"&gt;fab4061f47649310ccb876a4416d43b2&lt;/map&gt;&lt;order&gt;100&lt;/order&gt;&lt;script&gt;&lt;![CDATA[(function runTransformScript(source, map, log, target) {
+
+    // Blank urgency defaults to 3 - Low
+    var urgency = String(source.u_urgency).trim();
+    if (urgency === '') {
+        urgency = '3';
+        log.info('[CSV import] ' + source.u_number + ': blank urgency, defaulting to 3');
+    }
+    target.urgency = urgency;
+
+    // Unknown state labels become New
+    var states = { 'new': '1', 'in progress': '2', 'on hold': '3', 'resolved': '6', 'closed': '7', 'canceled': '8' };
+    var label = String(source.u_state).trim().toLowerCase();
+    if (!states[label]) {
+        log.info('[CSV import] ' + source.u_number + ': unknown state "' + source.u_state + '", setting New');
+    }
+    target.state = states[label] || '1';
+
+})(source, map, log, target);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_transform_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 19:27:59&lt;/sys_created_on&gt;&lt;sys_id&gt;a1d91a5347289310ccb876a4416d439f&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;onBefore&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_script_a1d91a5347289310ccb876a4416d439f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 19:39:06&lt;/sys_updated_on&gt;&lt;when&gt;onBefore&lt;/when&gt;&lt;/sys_transform_script&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;a1d91a5347289310ccb876a4416d439f&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 19:27:58&lt;/sys_created_on&gt;&lt;sys_id&gt;b80a5e5347289310ccb876a4416d4341&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 19:27:58&lt;/sys_updated_on&gt;&lt;table&gt;sys_transform_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1287288347</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>3c9f5adb47289310ccb876a4416d430d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f551e2180000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>onBefore</target_name>
+<type>Transform Script</type>
+<update_domain>global</update_domain>
+<update_guid>bf8c56970d2893106ae906fbc0c67eca</update_guid>
+<update_guid_history>bf8c56970d2893106ae906fbc0c67eca:-1287288347,340a5e53a2289310ef46979ea8eb0a48:1229222467</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_u_caller</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_caller" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=caller</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>caller</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_caller</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>41648edb47649310ccb876a4416d431a</sys_id><sys_name>caller</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_u_caller</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-2058887660</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>749f5adb47289310ccb876a4416d430a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f139180000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV.caller</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>59648edb36649310ff587f0a0bbabd4c</update_guid>
+<update_guid_history>59648edb36649310ff587f0a0bbabd4c:-2058887660</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_u_state</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_state" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=state</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>state</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_state</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>c1648edb47649310ccb876a4416d4321</sys_id><sys_name>state</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_u_state</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-50907396</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>789f5adb47289310ccb876a4416d430b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f139580000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV.state</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>95648edb4b6493109fd0d08656666555</update_guid>
+<update_guid_history>95648edb4b6493109fd0d08656666555:-50907396</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_9025965b47e49310ccb876a4416d4399</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Incident CSV to Incident"&gt;fab4061f47649310ccb876a4416d43b2&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_short_description&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_incident_csv_import&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 19:07:01&lt;/sys_created_on&gt;&lt;sys_id&gt;9025965b47e49310ccb876a4416d4399&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_short_description&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_9025965b47e49310ccb876a4416d4399&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 19:07:01&lt;/sys_updated_on&gt;&lt;target_field&gt;short_description&lt;/target_field&gt;&lt;target_table&gt;incident&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1631673700</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>7c9f5adb47289310ccb876a4416d430c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f53480a70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>u_short_description</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>fd351a5b98e49310fc19136aa87a8364</update_guid>
+<update_guid_history>fd351a5b98e49310fc19136aa87a8364:-1631673700</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_b6949ad747e49310ccb876a4416d4353</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;true&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Incident CSV to Incident"&gt;fab4061f47649310ccb876a4416d43b2&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_number&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_incident_csv_import&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 19:05:25&lt;/sys_created_on&gt;&lt;sys_id&gt;b6949ad747e49310ccb876a4416d4353&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_number&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_b6949ad747e49310ccb876a4416d4353&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 19:05:25&lt;/sys_updated_on&gt;&lt;target_field&gt;number&lt;/target_field&gt;&lt;target_table&gt;incident&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-330001195</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>b09f5adb47289310ccb876a4416d430d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f5330b020000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>u_number</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>52d4da1be5e49310028d077cb9d853da</update_guid>
+<update_guid_history>52d4da1be5e49310028d077cb9d853da:-330001195</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_data_source_8b7282d747649310ccb876a4416d4389</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_data_source"&gt;&lt;sys_data_source action="INSERT_OR_UPDATE"&gt;&lt;batch_size&gt;1000&lt;/batch_size&gt;&lt;category/&gt;&lt;connection_override_last_success_time/&gt;&lt;connection_timeout&gt;0&lt;/connection_timeout&gt;&lt;connection_url&gt;attachment://sys_data_source:8b7282d747649310ccb876a4416d4389/&lt;/connection_url&gt;&lt;connection_url_parameters/&gt;&lt;csv_delimiter/&gt;&lt;data_in_single_column&gt;false&lt;/data_in_single_column&gt;&lt;data_loader&gt;&lt;![CDATA[(function loadData(import_set_table, data_source, import_log, last_success_import_time, partition_info) {
+
+ // Add your code here to insert data to import_set_table 
+
+})(import_set_table, data_source, import_log, last_success_import_time, partition_info);]]&gt;&lt;/data_loader&gt;&lt;database_name/&gt;&lt;database_port/&gt;&lt;discard_arrays&gt;true&lt;/discard_arrays&gt;&lt;enable_parallel_loading&gt;false&lt;/enable_parallel_loading&gt;&lt;expand_node_children&gt;false&lt;/expand_node_children&gt;&lt;file_path/&gt;&lt;file_retrieval_method&gt;Attachment&lt;/file_retrieval_method&gt;&lt;format&gt;CSV&lt;/format&gt;&lt;glide_keystore&gt;false&lt;/glide_keystore&gt;&lt;header_row&gt;0&lt;/header_row&gt;&lt;import_connection_alias/&gt;&lt;import_set_table_label&gt;Incident CSV Import&lt;/import_set_table_label&gt;&lt;import_set_table_name&gt;u_incident_csv_import&lt;/import_set_table_name&gt;&lt;instance_name/&gt;&lt;jdbc_password/&gt;&lt;jdbc_server/&gt;&lt;jdbc_user_name/&gt;&lt;jpath_root_node/&gt;&lt;last_run_database_field/&gt;&lt;last_run_datetime/&gt;&lt;last_success_import_time/&gt;&lt;ldap_target/&gt;&lt;ldapprobe_result_set_rows&gt;200&lt;/ldapprobe_result_set_rows&gt;&lt;limit/&gt;&lt;maximum_rows/&gt;&lt;mid_server/&gt;&lt;name&gt;Incident CSV&lt;/name&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;oracle_port&gt;1521&lt;/oracle_port&gt;&lt;oracle_sid&gt;orcl&lt;/oracle_sid&gt;&lt;parallel_loading_script&gt;&lt;![CDATA[(function loadTasks(parallel_job_loader, data_source, import_log, last_success_import_time) {
+
+	// Invoke third party API, create partitions and insert partitions info in parallel job table
+
+})(parallel_job_loader, data_source, import_log, last_success_import_time);]]&gt;&lt;/parallel_loading_script&gt;&lt;parsing_script&gt;&lt;![CDATA[// The input value can be accessed through the variables named "line", "lineNumber" and "result"
+// The function uses result variable to return parse result back. 
+(function(line,lineNumber,result) {
+	// add code here
+})(line,lineNumber,result);]]&gt;&lt;/parsing_script&gt;&lt;properties/&gt;&lt;query&gt;All Rows from Table&lt;/query&gt;&lt;query_timeout&gt;0&lt;/query_timeout&gt;&lt;request_action/&gt;&lt;scp_authentication&gt;Username and Password&lt;/scp_authentication&gt;&lt;scp_password/&gt;&lt;scp_port/&gt;&lt;scp_server/&gt;&lt;scp_user_name/&gt;&lt;sheet_name&gt;1&lt;/sheet_name&gt;&lt;sheet_number&gt;1&lt;/sheet_number&gt;&lt;sql_statement/&gt;&lt;ssh_keyfile_path/&gt;&lt;support_pagination&gt;false&lt;/support_pagination&gt;&lt;sys_class_name&gt;sys_data_source&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 17:48:35&lt;/sys_created_on&gt;&lt;sys_id&gt;8b7282d747649310ccb876a4416d4389&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Incident CSV&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_data_source_8b7282d747649310ccb876a4416d4389&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 17:48:35&lt;/sys_updated_on&gt;&lt;table_name/&gt;&lt;type&gt;File&lt;/type&gt;&lt;use_batch_import&gt;false&lt;/use_batch_import&gt;&lt;use_import_connection_alias&gt;false&lt;/use_import_connection_alias&gt;&lt;use_integrated_authentication&gt;false&lt;/use_integrated_authentication&gt;&lt;use_last_run_datetime&gt;false&lt;/use_last_run_datetime&gt;&lt;xpath_root_node/&gt;&lt;zipped&gt;false&lt;/zipped&gt;&lt;/sys_data_source&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1815761916</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>b49f5adb47289310ccb876a4416d4309</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4ecb47a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>Incident CSV</target_name>
+<type>Data Source</type>
+<update_domain>global</update_domain>
+<update_guid>81434e5bc9649310540ef7835ea6ae14</update_guid>
+<update_guid_history>81434e5bc9649310540ef7835ea6ae14:1815761916</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_u_impact</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_impact" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=impact</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>impact</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_impact</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>4d648edb47649310ccb876a4416d431e</sys_id><sys_name>impact</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_u_impact</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>472259941</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>b89f5adb47289310ccb876a4416d430a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f139430000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV.impact</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>d5648edb5d6493109310a7e53b73ea52</update_guid>
+<update_guid_history>d5648edb5d6493109310a7e53b73ea52:472259941</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_u_urgency</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_urgency" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=urgency</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>urgency</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_urgency</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>c5648edb47649310ccb876a4416d431c</sys_id><sys_name>urgency</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_u_urgency</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-131123708</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>bc9f5adb47289310ccb876a4416d430b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f139310000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV.urgency</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>19648edb4d649310d575807b70347c4f</update_guid>
+<update_guid_history>19648edb4d649310d575807b70347c4f:-131123708</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_entry_53455a5b47e49310ccb876a4416d43e8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_entry"&gt;&lt;sys_transform_entry action="INSERT_OR_UPDATE"&gt;&lt;choice_action&gt;create&lt;/choice_action&gt;&lt;coalesce&gt;false&lt;/coalesce&gt;&lt;coalesce_case_sensitive&gt;false&lt;/coalesce_case_sensitive&gt;&lt;coalesce_empty_fields&gt;false&lt;/coalesce_empty_fields&gt;&lt;date_format&gt;yyyy-MM-dd HH:mm:ss&lt;/date_format&gt;&lt;map display_value="Incident CSV to Incident"&gt;fab4061f47649310ccb876a4416d43b2&lt;/map&gt;&lt;reference_value_field/&gt;&lt;source_field&gt;u_impact&lt;/source_field&gt;&lt;source_script&gt;&lt;![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]&gt;&lt;/source_script&gt;&lt;source_table&gt;u_incident_csv_import&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_entry&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 19:07:46&lt;/sys_created_on&gt;&lt;sys_id&gt;53455a5b47e49310ccb876a4416d43e8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;u_impact&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_entry_53455a5b47e49310ccb876a4416d43e8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 19:07:46&lt;/sys_updated_on&gt;&lt;target_field&gt;impact&lt;/target_field&gt;&lt;target_table&gt;incident&lt;/target_table&gt;&lt;use_source_script&gt;false&lt;/use_source_script&gt;&lt;/sys_transform_entry&gt;&lt;/record_update&gt;</payload>
+<payload_hash>221073353</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>f09f5adb47289310ccb876a4416d430c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f53533790000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>u_impact</target_name>
+<type>Field Map</type>
+<update_domain>global</update_domain>
+<update_guid>3c655e5bdde4931085e42aefb26df565</update_guid>
+<update_guid_history>3c655e5bdde4931085e42aefb26df565:221073353</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_transform_map_fab4061f47649310ccb876a4416d43b2</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_transform_map"&gt;&lt;sys_transform_map action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;copy_empty_fields&gt;false&lt;/copy_empty_fields&gt;&lt;create_new_record_on_empty_coalesce_fields&gt;false&lt;/create_new_record_on_empty_coalesce_fields&gt;&lt;enforce_mandatory_fields&gt;No&lt;/enforce_mandatory_fields&gt;&lt;name&gt;Incident CSV to Incident&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;run_business_rules&gt;true&lt;/run_business_rules&gt;&lt;run_script&gt;false&lt;/run_script&gt;&lt;script&gt;&lt;![CDATA[(function transformRow(source, target, map, log, isUpdate) {
+
+	// Add your code here
+
+})(source, target, map, log, action==="update");]]&gt;&lt;/script&gt;&lt;source_table&gt;u_incident_csv_import&lt;/source_table&gt;&lt;sys_class_name&gt;sys_transform_map&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 17:56:07&lt;/sys_created_on&gt;&lt;sys_id&gt;fab4061f47649310ccb876a4416d43b2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Incident CSV to Incident&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_transform_map_fab4061f47649310ccb876a4416d43b2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 17:56:07&lt;/sys_updated_on&gt;&lt;target_table&gt;incident&lt;/target_table&gt;&lt;/sys_transform_map&gt;&lt;/record_update&gt;</payload>
+<payload_hash>512253523</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>f49f5adb47289310ccb876a4416d430d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f3979b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table/>
+<target_name>Incident CSV to Incident</target_name>
+<type>Table Transform Map</type>
+<update_domain>global</update_domain>
+<update_guid>4ff4ce1ff66493107b08f07b4d5f8d81</update_guid>
+<update_guid_history>4ff4ce1ff66493107b08f07b4d5f8d81:512253523</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_db_object_8d644edb47649310ccb876a4416d43e3</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access/><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_data_interface>false</is_data_interface><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Incident CSV</label><live_feed_enabled>false</live_feed_enabled><name>u_incident_csv_import</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class display_value="Import Set Row" name="sys_import_set_row">06803e7b8c1103100a22deb6dd2b4e9c</super_class><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>8d644edb47649310ccb876a4416d43e3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Incident Csv Import</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_db_object_8d644edb47649310ccb876a4416d43e3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><update_access>false</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+<payload_hash>1182234123</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>f89f5adb47289310ccb876a4416d4309</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f138cc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV</target_name>
+<type>Table</type>
+<update_domain>global</update_domain>
+<update_guid>11648edb7f649310d4c48a3835d88937</update_guid>
+<update_guid_history>11648edb7f649310d4c48a3835d88937:1182234123</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_incident_csv_import_u_number</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_number" table="u_incident_csv_import"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true,import_attribute_name=number</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>number</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_number</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>u_incident_csv_import</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 17:53:31</sys_created_on><sys_id>85648edb47649310ccb876a4416d4314</sys_id><sys_name>number</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_u_incident_csv_import_u_number</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 17:53:31</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1805447026</payload_hash>
+<remote_update_set display_value="Incident CSV Import v1.0.0">f09f5adb47289310ccb876a4416d4308</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-19 19:52:17</sys_created_on>
+<sys_id>fc9f5adb47289310ccb876a4416d430a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1f4f138eb0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-19 19:52:17</sys_updated_on>
+<table>u_incident_csv_import</table>
+<target_name>Incident CSV.number</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>15648edbed649310fcfb44c1dc1f663a</update_guid>
+<update_guid_history>15648edbed649310fcfb44c1dc1f663a:-1805447026</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
