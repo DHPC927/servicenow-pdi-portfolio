@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-10-28 17:59:18">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>Short Description Required Client Script v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>a706cc4c4714d310ccb876a4416d435e</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-28 17:59:16</sys_created_on>
+<sys_id>beb2b49c47585710ccb876a4416d4345</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-28 17:59:16</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_action_c0994e93d7b30200f2d224837e610364</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>short_description</field><field_message/><field_message_type/><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2015-11-23 15:46:18</sys_created_on><sys_id>c0994e93d7b30200f2d224837e610364</sys_id><sys_mod_count>3</sys_mod_count><sys_name>short_description</sys_name><sys_package display_value="Incident Management - Core" source="com.snc.incident_management">20b7767b8c1903100a22deb6dd2b4eaa</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_policy_action_c0994e93d7b30200f2d224837e610364</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-28 17:28:40</sys_updated_on><table>incident</table><ui_policy display_value="Fields set to mandatory for all states">0c090e93d7b30200f2d224837e61030a</ui_policy><value/><value_action/><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=c0994e93d7b30200f2d224837e610364"/></record_update>]]></payload>
+<payload_hash>-1076989916</payload_hash>
+<remote_update_set display_value="Short Description Required Client Script v1.0.0">beb2b49c47585710ccb876a4416d4345</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-28 17:59:16</sys_created_on>
+<sys_id>3ab2b49c47585710ccb876a4416d4346</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a1838e8f130000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-28 17:59:16</sys_updated_on>
+<table>incident</table>
+<target_name>short_description</target_name>
+<type>UI Policy Action</type>
+<update_domain>global</update_domain>
+<update_guid>62bbe010a0585710eb3101e8721c87a3</update_guid>
+<update_guid_history>62bbe010a0585710eb3101e8721c87a3:-1076989916,27da6c5c901857106fd5c2d65a130c56:1501189984,5a85d4148f9457106986e52d384032ab:-1076989916,9e85d414bf945710a3de9fc1a9f974a6:1501189984</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_509680cc4714d310ccb876a4416d432c</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Require short description&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onSubmit() {
+    jslog('[My client script] onSubmit started');
+
+    var shortDesc = g_form.getValue('short_description');
+
+    // trim() so a field holding only spaces counts as empty
+    if (shortDesc.trim() === '') {
+        g_form.addErrorMessage('[My client script] Short description is required - please describe the issue before submitting.');
+        g_form.showFieldMsg('short_description', 'Tell us what is wrong, in one line.', 'error');
+        return false;   // this is what stops the submit
+    }
+
+    g_form.hideFieldMsg('short_description', true);
+    return true;        // let the save go ahead
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-10-27 20:09:19&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;509680cc4714d310ccb876a4416d432c&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Require short description&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_509680cc4714d310ccb876a4416d432c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-10-28 15:51:43&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onSubmit&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>15513312</payload_hash>
+<remote_update_set display_value="Short Description Required Client Script v1.0.0">beb2b49c47585710ccb876a4416d4345</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-28 17:59:16</sys_created_on>
+<sys_id>f2b2b49c47585710ccb876a4416d4346</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a18335cdca0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-28 17:59:16</sys_updated_on>
+<table>incident</table>
+<target_name>Require short description</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>6e85d4146a945710704aacc7518246e5</update_guid>
+<update_guid_history>6e85d4146a945710704aacc7518246e5:15513312,d5f9c8c0b654d3105bd6cb922c1fca76:-625031065,bd788c802454d310deda1300cc65aaa3:1261126430,0ee64ccc9b14d310469a575b329d1f72:-625031065</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
