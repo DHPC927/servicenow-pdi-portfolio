@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-10-22 19:06:24">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Before BR on incident deriving priority from the ITIL urgency/impact matrix, plus deactivation of the OOB Priority Lookup data lookup definition (which otherwise overwrites it).</description>
+<inserted/>
+<name>Priority Matrix BR v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>04d4c29e470c1310ccb876a4416d43db</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-22 19:06:21</sys_created_on>
+<sys_id>cf880296474c1310ccb876a4416d4358</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-22 19:06:21</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>dl_definition_302849102b031000de0aba36a3fd5631</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="dl_definition"><dl_definition action="INSERT_OR_UPDATE"><active>false</active><matcher_table>dl_u_priority</matcher_table><name>Priority Lookup</name><run_on_form_change>true</run_on_form_change><run_on_insert>true</run_on_insert><run_on_update>true</run_on_update><source_table>incident</source_table><sys_class_name>dl_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2011-12-15 23:14:52</sys_created_on><sys_id>302849102b031000de0aba36a3fd5631</sys_id><sys_mod_count>5</sys_mod_count><sys_name>Priority Lookup</sys_name><sys_package display_value="Data Lookup and Record Matching Support" source="com.glide.data_lookup">3756f2ff8c9503100a22deb6dd2b4e52</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>dl_definition_302849102b031000de0aba36a3fd5631</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-22 19:03:30</sys_updated_on></dl_definition></record_update>]]></payload>
+<payload_hash>-1783560742</payload_hash>
+<remote_update_set display_value="Priority Matrix BR v1.0.0">cf880296474c1310ccb876a4416d4358</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-22 19:06:21</sys_created_on>
+<sys_id>0b880296474c1310ccb876a4416d4359</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a164ff39f80000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-22 19:06:21</sys_updated_on>
+<table/>
+<target_name>Priority Lookup</target_name>
+<type>Data Lookup Definitions</type>
+<update_domain>global</update_domain>
+<update_guid>c5e70616ab4c13106fcc5829c38828e2</update_guid>
+<update_guid_history>c5e70616ab4c13106fcc5829c38828e2:-1783560742,16d78216824c13102f4c3626bb2ae92b:587773323,17e0c656780c13105141e27cb2171a11:-1783560742,13e0c656020c1310b819c84c90937a0d:587773323</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_729bbdda47c81310ccb876a4416d439f</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Priority from urgency and impact&lt;/name&gt;&lt;order&gt;300&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[/*
+ * Business Rule: "Priority from urgency and impact"
+ * Table:   incident
+ * When:    before  |  Insert: true  |  Update: true  |  Advanced: true
+ * Order:   300
+ *
+ * Sets priority from the standard ITIL 3x3 urgency/impact matrix.
+ *
+ * WHY THIS RULE NEEDS THE OOB DATA LOOKUP TURNED OFF
+ * --------------------------------------------------
+ * The incident table ships with a Data Lookup Definition called "Priority
+ * Lookup" (source_table=incident, matcher_table=dl_u_priority, run_on_insert
+ * and run_on_update both true). The Data Lookup engine is NOT a business rule -
+ * no sys_script record references it - so it does not sit in the business-rule
+ * order chain. It runs AFTER every before business rule, which means it
+ * silently overwrote whatever this rule wrote. Verified empirically on
+ * 2026-10-22: this rule logged "fired for 11 -&gt; priority 5" while the saved
+ * record read 1 - Critical. No Order value can beat it.
+ *
+ * Deactivating that definition hands this field to this rule.
+ *
+ * NOTE: the out-of-box matrix and this one disagree on one cell. The OOB
+ * dl_u_priority table maps impact 3 + urgency 3 to "4 - Low"; the standard
+ * ITIL matrix (and this rule) maps it to "5 - Planning". That cell is the
+ * cleanest proof this rule is the one in control.
+ */
+(function executeRule(current, previous /*null when async*/) {
+
+    // key = urgency + impact, both as strings
+    var MATRIX = {
+        '11': 1,  // urgency 1 High   + impact 1 High   -&gt; 1 - Critical
+        '12': 2,  // urgency 1 High   + impact 2 Medium -&gt; 2 - High
+        '13': 3,  // urgency 1 High   + impact 3 Low    -&gt; 3 - Moderate
+        '21': 2,  // urgency 2 Medium + impact 1 High   -&gt; 2 - High
+        '22': 3,  // urgency 2 Medium + impact 2 Medium -&gt; 3 - Moderate
+        '23': 4,  // urgency 2 Medium + impact 3 Low    -&gt; 4 - Low
+        '31': 3,  // urgency 3 Low    + impact 1 High   -&gt; 3 - Moderate
+        '32': 4,  // urgency 3 Low    + impact 2 Medium -&gt; 4 - Low
+        '33': 5   // urgency 3 Low    + impact 3 Low    -&gt; 5 - Planning
+    };
+
+    // .toString() turns the GlideElement into its raw value ("1"), not an object
+    var key = current.urgency.toString() + current.impact.toString();
+    var newPriority = MATRIX[key];
+
+    if (!newPriority) {
+        gs.warn('[Priority Matrix] No matrix entry for urgency/impact "' + key + '"');
+        return; // leave priority alone rather than guessing
+    }
+
+    // before rule: mutate current directly. NEVER current.update() here - infinite loop.
+    current.setValue('priority', newPriority);
+
+})(current, previous);
+
+/* Backed up in Update Set: Priority Matrix BR v1.0.0 */]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-10-22 18:12:55&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;729bbdda47c81310ccb876a4416d439f&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Priority from urgency and impact&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_729bbdda47c81310ccb876a4416d439f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-10-22 19:02:08&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=729bbdda47c81310ccb876a4416d439f"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;729bbdda47c81310ccb876a4416d439f&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-10-22 18:12:55&lt;/sys_created_on&gt;&lt;sys_id&gt;8c5cf15e47c81310ccb876a4416d43a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-10-22 18:12:55&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>50400626</payload_hash>
+<remote_update_set display_value="Priority Matrix BR v1.0.0">cf880296474c1310ccb876a4416d4358</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-22 19:06:22</sys_created_on>
+<sys_id>0b880296474c1310ccb876a4416d435a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a164fdfb520000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-22 19:06:22</sys_updated_on>
+<table>incident</table>
+<target_name>Priority from urgency and impact</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>1597069e710c1310ac05311ae02231af</update_guid>
+<update_guid_history>1597069e710c1310ac05311ae02231af:50400626,0e118e96680c13108c287fce7356d9fc:-453811065,02cf3516a10c13102a9f595de4127946:1122631547,554ef152a10c1310655596eda6548d6a:-1745220379,5c5c755e41c813104dd1ca65bc11d8c5:1131634648</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
