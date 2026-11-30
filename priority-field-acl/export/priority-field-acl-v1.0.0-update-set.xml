@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-10-27 19:27:17">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>Priority Field ACL v1.0.0</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>444013b3478c9310ccb876a4416d432e</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-27 19:27:14</sys_created_on>
+<sys_id>6d4d3b3f47c0d310ccb876a4416d4314</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-27 19:27:14</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_48e65fbf478c9310ccb876a4416d438c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>incident.priority</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-27 16:43:48</sys_created_on><sys_id>48e65fbf478c9310ccb876a4416d438c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>incident.priority</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_48e65fbf478c9310ccb876a4416d438c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-27 16:43:48</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-1187997180</payload_hash>
+<remote_update_set display_value="Priority Field ACL v1.0.0">6d4d3b3f47c0d310ccb876a4416d4314</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-27 19:27:14</sys_created_on>
+<sys_id>a54d3b3f47c0d310ccb876a4416d4315</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a17e3f1f7b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-27 19:27:14</sys_updated_on>
+<table>incident.priority</table>
+<target_name>incident.priority</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>2bd75f33d1cc931097f813dd961da125</update_guid>
+<update_guid_history>2bd75f33d1cc931097f813dd961da125:-1187997180</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_fbf653ff478c9310ccb876a4416d43bd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-27 16:43:48</sys_created_on><sys_id>fbf653ff478c9310ccb876a4416d43bd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.itil</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="">48e65fbf478c9310ccb876a4416d438c</sys_security_acl><sys_update_name>sys_security_acl_role_fbf653ff478c9310ccb876a4416d43bd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-27 16:43:48</sys_updated_on><sys_user_role display_value="itil" name="itil">282bf1fac6112285017366cb5f867469</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-278938032</payload_hash>
+<remote_update_set display_value="Priority Field ACL v1.0.0">6d4d3b3f47c0d310ccb876a4416d4314</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-27 19:27:15</sys_created_on>
+<sys_id>b54d3b3f47c0d310ccb876a4416d4316</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a17e3f1ec50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-27 19:27:15</sys_updated_on>
+<table>48e65fbf478c9310ccb876a4416d438c</table>
+<target_name>.itil</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>67d75f33bacc9310acff2e1200e4801a</update_guid>
+<update_guid_history>67d75f33bacc9310acff2e1200e4801a:-278938032</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_3f004001a7102000dada192bd9acf4bf</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions/&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;1000&lt;/order&gt;&lt;reverse_if_false&gt;false&lt;/reverse_if_false&gt;&lt;run_scripts&gt;false&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;Priority is managed by Data Lookup - set as read-only&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2012-02-18 05:15:02&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path/&gt;&lt;sys_id&gt;3f004001a7102000dada192bd9acf4bf&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Priority is managed by Data Lookup - set as read-only&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Data Lookup and Record Matching Support" source="com.glide.data_lookup"&gt;3756f2ff8c9503100a22deb6dd2b4e52&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_3f004001a7102000dada192bd9acf4bf&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-10-27 18:11:48&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;ui_type/&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>644512498</payload_hash>
+<remote_update_set display_value="Priority Field ACL v1.0.0">6d4d3b3f47c0d310ccb876a4416d4314</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-10-27 19:27:15</sys_created_on>
+<sys_id>f94d3b3f47c0d310ccb876a4416d4316</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a17e8fb2400000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-10-27 19:27:15</sys_updated_on>
+<table>incident</table>
+<target_name>Priority is managed by Data Lookup - set as read-only</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>700c6bbbcc40d310ec5dc2dbbfef256c</update_guid>
+<update_guid_history>700c6bbbcc40d310ec5dc2dbbfef256c:644512498,33972bbf7800d3102c3c7a21a2e7d217:59558023,f3972bbfc700d310697cdf7c65ae6013:644512498</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
